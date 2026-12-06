@@ -3,13 +3,13 @@
   "packages": [
     {
       "name": "@ai-sdk/deepinfra",
-      "reviewedVersion": "3.0.97",
+      "reviewedVersion": "3.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.deepInfra`, `OpenAICompatibleProvider`, `DeepInfraProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.deepInfra`, `OpenAICompatibleProvider`, `DeepInfraProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-udckp+w0lzVvy34s6bFQILzF1r8UNZ8A9IlJ8fX3dYdAY5Nekq2tL8TgoeVwjYe8FJ2WzUXflqsdC9zW98gLVA==",
-      "sourceRef": "npm:@ai-sdk/deepinfra@3.0.97",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-dSEkwOCnfYkOAbHbXuTzFVrPlyA9srr64rP2omy7K8eksbtucV/+/fL9oWs+FDAPV4kW/Y7w6q+YmyS78ZQjIw==",
+      "sourceRef": "npm:@ai-sdk/deepinfra@3.0.102",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -17,7 +17,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ]
 }

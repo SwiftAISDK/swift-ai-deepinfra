@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-deepinfra",
-  "version": "1.2.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.3.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.2.0"
+      "from": "1.9.0"
     },
     {
       "package": "swift-ai-openai-compatible",
-      "from": "1.2.0"
+      "from": "1.4.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/deepinfra 3.0.95 to 3.0.97. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Expose the published model capability lookup and align the native npm request identity. Upstream evidence reviewed against @ai-sdk/deepinfra 3.0.102.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.2.0 to 1.9.0, swift-ai-openai-compatible 1.2.0 to 1.4.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-deepinfra",
   "upstream": [
     {
       "name": "@ai-sdk/deepinfra",
-      "reviewedVersion": "3.0.97",
+      "reviewedVersion": "3.0.102",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.deepInfra`, `OpenAICompatibleProvider`, `DeepInfraProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.deepInfra`, `OpenAICompatibleProvider`, `DeepInfraProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-udckp+w0lzVvy34s6bFQILzF1r8UNZ8A9IlJ8fX3dYdAY5Nekq2tL8TgoeVwjYe8FJ2WzUXflqsdC9zW98gLVA==",
-      "sourceRef": "npm:@ai-sdk/deepinfra@3.0.97",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-dSEkwOCnfYkOAbHbXuTzFVrPlyA9srr64rP2omy7K8eksbtucV/+/fL9oWs+FDAPV4kW/Y7w6q+YmyS78ZQjIw==",
+      "sourceRef": "npm:@ai-sdk/deepinfra@3.0.102",
+      "testRef": "768cd3ac4d4940cfe989a32d48dd3701d2ab835e",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "EmbeddingModelV4",
@@ -44,7 +44,7 @@
         "LanguageModelV4",
         "ProviderV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -63,7 +63,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepinfra/Porting/map.json",
-      "sha256": "6a2ee603bf05c193d01ea4921f8aaa78bb858ced143a89ed9ef94db6b7c49088"
+      "sha256": "eb72c14678a020f0c5eb4008978f82769853a526eb236961f8b3c1c29bc076ff"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepinfra/README.md",
@@ -75,7 +75,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepinfra/Sources/SwiftAIDeepInfra/DeepInfraProvider.swift",
-      "sha256": "862bc75c2b88a7714c5bee21b1852d6798d3a3157dfd33572749ece90222fb6d"
+      "sha256": "0d14a602087ba6132b7435f974a3e9dfa67c42821e90346504315957c400cae6"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepinfra/Sources/SwiftAIDeepInfra/DeepInfraRouting.swift",
@@ -90,8 +90,12 @@
       "sha256": "8578db3fde14c9e12014c856ce4fb776c48d3aace111452f136b524bcdbc2927"
     },
     {
+      "canonicalPath": "Packages/swift-ai-deepinfra/Sources/SwiftAIDeepInfra/PublishedModelCapabilities.swift",
+      "sha256": "4a1beb68b85012a26db09a7a60103d505ef79b62f352d3c3d4f83983fced8bb5"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-deepinfra/Tests/SwiftAIDeepInfraTests/DeepInfraProviderTests.swift",
-      "sha256": "4abcac75ac0b42814319fcbaf0548269aeaddd4d4e6ea6534c739fcff51988ff"
+      "sha256": "2312f7cc891c964dfaa28a999dc6eecbda9332b862ee2305275845579b4c9bea"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepinfra/Tests/SwiftAIDeepInfraTests/DeepInfraUpstreamParityTests.swift",

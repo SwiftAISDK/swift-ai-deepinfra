@@ -21,7 +21,8 @@
       "Sources/SwiftAIDeepInfra/DeepInfraProvider.swift",
       "Sources/SwiftAIDeepInfra/DeepInfraRouting.swift",
       "Sources/SwiftAIDeepInfra/DeepInfraUsage.swift",
-      "Sources/SwiftAIDeepInfra/ImageInputCapabilities.swift"
+      "Sources/SwiftAIDeepInfra/ImageInputCapabilities.swift",
+      "Sources/SwiftAIDeepInfra/PublishedModelCapabilities.swift"
     ],
     "tests": [
       "Tests/SwiftAIDeepInfraTests/DeepInfraProviderTests.swift",
